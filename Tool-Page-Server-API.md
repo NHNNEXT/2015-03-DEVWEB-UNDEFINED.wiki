@@ -4,4 +4,4 @@ HTTP Method type : POST
 
 URL              : /scene 
 
-데이터 형식         : "sceneData" : String(JSON)
+데이터 형식         : "sceneData" : String(JSONObject)
