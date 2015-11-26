@@ -1,7 +1,7 @@
-####블록 리스트를 보낼 장소  
+#### scene단위로 저장
 
 HTTP Method type : POST 
 
-URL              : /getBlock.do 
+URL              : /scene 
 
 데이터 형식         : "data" : String(JSON)
