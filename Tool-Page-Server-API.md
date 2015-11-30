@@ -12,7 +12,7 @@ example)
 ```
 {  
    "sceneId":1,
-   "name":"startScene",
+   "sceneName":"startScene",
    "blockList":[  
       {  
          "blockId":1,
@@ -90,6 +90,11 @@ example)
             sceneId : 1,
             nextSceneId : 0,
             sceneName : "START SCENE"
+        },
+        {
+            sceneId : 2,
+            nextSceneId : 0,
+            sceneName : "SECOND SCENE"
         }
     ]
 }
