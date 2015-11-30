@@ -1,4 +1,4 @@
-### URL : /scene 
+/scene 
 
 #####POST 
 데이터 형식         : "sceneData" : String(JSONObject)
@@ -73,5 +73,24 @@ example)
          ]
       }
    ]
+}
+```
+
+##/project 
+#####GET
+projectId=?
+
+example)
+```
+{
+    projectName : "철수 바보",
+    projectId : 1,
+    sceneList : [
+        {
+            sceneId : 1,
+            nextSceneId : 0,
+            sceneName : "START SCENE"
+        }
+    ]
 }
 ```
