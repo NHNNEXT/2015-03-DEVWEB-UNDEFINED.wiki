@@ -1,7 +1,77 @@
-#### scene단위로 저장
+### URL : /scene 
 
-HTTP Method type : POST 
-
-URL              : /scene 
-
+#####POST 
 데이터 형식         : "sceneData" : String(JSONObject)
+
+#####GET 
+sceneId=? 원하는 id 보내세여 
+
+return 형식 : Json 
+
+example)
+```
+{  
+   "sceneId":1,
+   "name":"startScene",
+   "blockList":[  
+      {  
+         "blockId":1,
+         "nextBlockId":2,
+         "actionList":[  
+            {  
+               "actionId":1,
+               "type":"CHARACTER"
+            },
+            {  
+               "actionId":2,
+               "type":"BACKGROUND"
+            },
+            {  
+               "actionId":3,
+               "type":"CHARACTER"
+            }
+         ]
+      },
+      {  
+         "blockId":2,
+         "nextBlockId":3,
+         "actionList":[  
+            {  
+               "actionId":4,
+               "type":"TEXT"
+            }
+         ]
+      },
+      {  
+         "blockId":3,
+         "nextBlockId":4,
+         "actionList":[  
+            {  
+               "actionId":5,
+               "type":"TEXT"
+            }
+         ]
+      },
+      {  
+         "blockId":4,
+         "nextBlockId":5,
+         "actionList":[  
+            {  
+               "actionId":6,
+               "type":"TEXT"
+            }
+         ]
+      },
+      {  
+         "blockId":5,
+         "nextBlockId":6,
+         "actionList":[  
+            {  
+               "actionId":7,
+               "type":"CHARACTER"
+            }
+         ]
+      }
+   ]
+}
+```
