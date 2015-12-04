@@ -1,4 +1,9 @@
-/scene 
+##/projects 
+#####GET
+
+Resoponse Data : JSON (프로젝트의 목록만 보냄)
+
+##/scene 
 
 #####POST 
 데이터 형식         : "sceneData" : String(JSONObject)
@@ -6,7 +11,7 @@
 #####GET 
 sceneId=? 원하는 id 보내세여 
 
-return 형식 : Json 
+Response Data : Json 
 
 example)
 ```
@@ -79,6 +84,8 @@ example)
 ##/project 
 #####GET
 projectId=?
+
+Response Data : JSON
 
 example)
 ```
