@@ -106,3 +106,13 @@ example)
     ]
 }
 ```
+######POST 
+데이터 형식 : "projectData" : JSON 
+
+example)
+```
+{
+    "projectName" : "New Project",
+    "projectId" : 1
+}
+```
